@@ -1,0 +1,7 @@
+{
+  "appId": "com.talas.cnc",
+  "appName": "TALAŞ",
+  "webDir": "www",
+  "backgroundColor": "#0e1a2b",
+  "android": { "allowMixedContent": false }
+}
